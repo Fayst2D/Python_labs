@@ -1,5 +1,5 @@
 import pytest
-from lab.models import Student
+from lab2.lab.models import Student
 
 
 @pytest.fixture

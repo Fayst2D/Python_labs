@@ -1,8 +1,8 @@
 import sys
 from typing import List
-from lab.models import Student
-from lab import io_utils, processing
-from lab.errors import LabError, DataValidationError, NotFoundError
+from lab2.lab.models import Student
+from lab2.lab import processing, io_utils
+from lab2.lab.errors import LabError, DataValidationError, NotFoundError
 
 
 def print_menu() -> None:

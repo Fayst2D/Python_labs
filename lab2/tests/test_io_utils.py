@@ -1,9 +1,9 @@
 import csv
 import os
 import pytest
-from lab.models import Student
-from lab import io_utils
-from lab.errors import DataValidationError
+from lab2.lab.models import Student
+from lab2.lab import io_utils
+from lab2.lab.errors import DataValidationError
 
 
 def test_write_and_read_students_csv_roundtrip(tmp_path):

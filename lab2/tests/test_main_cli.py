@@ -1,5 +1,5 @@
 import pytest
-from lab import main
+from lab2.lab import main
 
 
 def test_cli_basic_add_show_exit(monkeypatch, capsys):

@@ -1,7 +1,7 @@
 import pytest
-from lab.models import Student
-from lab import processing
-from lab.errors import DataValidationError, NotFoundError
+from lab2.lab.models import Student
+from lab2.lab import processing
+from lab2.lab.errors import DataValidationError, NotFoundError
 
 
 def test_parse_grades_input_valid_and_empty():

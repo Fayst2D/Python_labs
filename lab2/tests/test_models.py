@@ -1,6 +1,6 @@
 import pytest
-from lab.models import Student
-from lab.errors import DataValidationError
+from lab2.lab.models import Student
+from lab2.lab.errors import DataValidationError
 
 
 def test_student_average_and_padding():
